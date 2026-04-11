@@ -1,7 +1,7 @@
 export async function getDashboard() {
   const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/dashboard`, {
     method: "GET",
-    credentials: "include", // include cookies
+    credentials: "include",
   });
 
   const result = await res.json();
