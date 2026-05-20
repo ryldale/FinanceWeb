@@ -103,10 +103,6 @@ export default function Login() {
             <Button type="submit" className="w-full">
               Login
             </Button>
-
-            <Button variant="outline" className="w-full">
-              Login with Google
-            </Button>
           </CardFooter>
         </form>
       </Card>

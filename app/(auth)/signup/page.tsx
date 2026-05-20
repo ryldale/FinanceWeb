@@ -40,13 +40,12 @@ export default function SignUp() {
       console.log(result);
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
     } catch (err: any) {
-      console.error(err.message);
-
-      if (err.message.includes("security purposes")) {
-        alert("Please wait a few seconds before trying again.");
-      } else {
-        alert(err.message);
+      if (err.message === "Email already exists") {
+        alert("This email is already registered. Please login instead.");
+        return;
       }
+
+      alert(err.message || "Signup failed");
     } finally {
       setLoading(false);
     }
